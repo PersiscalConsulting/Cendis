@@ -155,3 +155,8 @@
 	path = cd-custom/custom_stock_pallet_direct
 	url = git@github.com:LautaChoque/custom_stock_pallet_direct.git
 	branch = main
+
+[submodule "cd-custom/custom_package_manager_base"]
+	path = cd-custom/custom_package_manager_base
+	url = git@github.com:CENDIS-SA/custom_package_manager_base.git
+	branch = main
