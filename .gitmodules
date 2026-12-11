@@ -165,3 +165,8 @@
 	path = cd-custom/custom_outgoing_upgrade
 	url = git@github.com:CENDIS-SA/custom_outgoing_upgrade.git
 	branch = main
+
+[submodule "cd-custom/custom_outgoing_packs_control"]
+	path = cd-custom/custom_outgoing_packs_control
+	url = git@github.com:CENDIS-SA/custom_outgoing_packs_control.git
+	branch = main
